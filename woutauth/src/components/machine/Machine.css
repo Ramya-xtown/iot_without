@@ -1,0 +1,241 @@
+.machinemodal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 10px;
+  z-index: 1000;
+  width: 95%;
+  max-height: 95vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.machineoverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.MachineData {
+  padding: 0.75rem;
+  background-color: #1a1c20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.MachineData .MachineData-header {
+  padding: 0.5rem 1rem;
+  gap: 1rem;
+  background: #22252a;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.MachineData .MachineData-header .MachineData-title {
+  font-size: 24px;
+  font-weight: bolder;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.MachineData .MachineData-header .close-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+
+.MachineData .MachineData-head {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  align-items: center;
+  color: white;
+}
+
+.MachineData .MachineData-head .MachineData-data{
+  padding: 0.5rem 1rem;
+  background: #22252a;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.MachineData .MachineData-head .MachineData-data .Machine-id{
+  padding: 0.5rem;
+  font-size: 24px;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.MachineData .MachineData-head .MachineData-data .camera-status {
+  padding: 0.7rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+  margin: 0.6rem;
+}
+
+.MachineData .MachineData-head .MachineData-data .camera-status.active {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+}
+
+.MachineData .MachineData-head .MachineData-data .camera-status.inactive {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ff4444;
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+}
+
+
+.MachineData .machine-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.75rem;
+}
+
+.MachineData .machine-grid .machine-section{
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 1rem;
+  background: #22252a;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+
+.MachineData .machine-grid .machine-section .input{
+  text-align: center;
+  padding: 0.5rem;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+}
+
+.MachineData .machine-grid .machine-section .output{
+  text-align: center;
+  padding: 0.5rem;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+}
+
+
+.MachineData .machine-grid .machine-section .machine-values .machine-card{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: #2a2d32;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  border: 1px solid #363a3f;
+  margin-bottom: 0.5rem;
+}
+
+.MachineData .machine-grid .machine-section .machine-values .machine-card .machine-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.MachineData .machine-grid .machine-section .machine-values .machine-card .machine-label {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.MachineData .machine-grid .machine-section .machine-values .machine-card .machine-status-circle {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.MachineData .machine-grid .machine-section .machine-values .machine-card .machine-status-circle.active {
+  background-color: #4caf50;
+  box-shadow: 0 0 0 0 #11A818;
+  animation: pulsing 1s infinite cubic-bezier(0.66, 0, 0, 1);
+  transition: all 300ms ease-in-out;
+}
+
+@keyframes pulsing {
+  to {
+      box-shadow: 0 0 0 10px rgba(17, 168,24,0);}
+}
+
+.MachineData .machine-grid .machine-section .machine-values .machine-card .machine-status-circle.inactive {
+  background-color: #f44336;
+  box-shadow: 0 0 0 0 #cf554d;
+  animation: pulsing 1s infinite cubic-bezier(0.66, 0, 0, 1);
+  transition: all 300ms ease-in-out;
+}
+
+
+.MachineData .machine-grid .machine-section .no-data {
+  text-align: center;
+  color: white;
+}
+
+.MachineData .machine-grid .total-count{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  background: #22252a;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  width: 80%;
+  height: 20vh;
+}
+
+.MachineData .machine-grid .total-count .count{
+  text-align: center;
+  padding: 0.5rem;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+}
+
+.MachineData .machine-grid .total-count span{
+  padding: 0.5rem;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.MachineData .machine-grid .total-count .no-data {
+  text-align: center;
+  color: white;
+}

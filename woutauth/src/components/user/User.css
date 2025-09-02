@@ -1,0 +1,195 @@
+.user-page {
+  background-color: #2c2f38;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  color: #e1e1e1;
+}
+
+.user-page .user-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-page .user-section .add-section {
+  width: 350px;
+  margin: 30px auto;
+  background-color: #3a414c;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.user-page .user-section .add-section .heading {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.user-page .user-section .add-section .floating-label-group {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.user-page .user-section .add-section .floating-label-group input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: #2f353b;
+  color: #e1e1e1;
+  outline: none;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.user-page .user-section .add-section .floating-label-group input:focus {
+  border-color: #007bff;
+  background-color: #393f44;
+}
+
+.user-page .user-section .add-section .floating-label-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 1rem;
+  pointer-events: none;
+  transition: 0.2s ease all;
+  padding: 0 4px;
+}
+
+.user-page .user-section .add-section .floating-label-group input:focus + label,
+.user-page
+  .user-section
+  .add-section
+  .floating-label-group
+  input:not(:placeholder-shown)
+  + label {
+  top: 0;
+  left: 10px;
+  font-size: 0.75rem;
+  color: #007bff;
+  background-color: #3a414c;
+}
+
+.user-page .user-section .add-section .select-group {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.user-page .user-section .add-section .select-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: #aaa;
+  padding: 0 4px;
+  pointer-events: none;
+  transition: 0.2s ease all;
+}
+
+.user-page .user-section .add-section .select-group select {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: #2f353b;
+  color: #e1e1e1;
+  appearance: none;
+  outline: none;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.user-page .user-section .add-section .select-group select:focus {
+  border-color: #007bff;
+  background-color: #393f44;
+}
+
+.user-page .user-section .add-section .select-group label.float {
+  top: 0;
+  left: 10px;
+  font-size: 0.75rem;
+  color: #007bff;
+  background-color: #3a414c;
+}
+
+.user-page .user-section .add-section button.btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.user-page .user-section .add-section button.btn:disabled {
+  background-color: #444;
+  cursor: not-allowed;
+}
+
+.error-message {
+    background: rgba(239, 68, 68, 0.1);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+
+.user-page .user-list {
+  margin-top: 20px;
+  background-color: #3a414c;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.user-page .user-list .heading {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-align: center;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.user-page .user-list .user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-page .user-list .user-table th,
+.user-page .user-list .user-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  background: none;
+}
+
+.user-page .user-list .user-table button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.user-page .user-list .user-table .action-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-page .user-list .user-table .delete-icon {
+  color: #d42317;
+  height: 18px;
+  width: 18px;
+}
+
+.user-page .user-list .user-table .delete-icon:hover {
+  color: #c03324;
+}

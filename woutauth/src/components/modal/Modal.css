@@ -1,0 +1,297 @@
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 10px;
+  z-index: 1000;
+  width: 95%;
+  max-height: 95vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.MachineModal {
+  padding: 0.75rem;
+  background-color: #1a1c20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.MachineModal .MachineModal-header {
+  padding: 0.5rem 1rem;
+  background: #22252a;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.MachineModal .MachineModal-header .machine-title {
+  font-size: 18px;
+  font-weight: bolder;
+}
+
+.MachineModal .MachineModal-header .close-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.MachineModal .MachineModal-header .timestamp {
+  font-size: 14px;
+  font-weight: bolder;
+}
+
+.MachineModal .MachineModal-header .Machine-data {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.MachineModal .MachineModal-header .Machine-data .machine-status {
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.MachineModal .MachineModal-header .Machine-data .machine-status.active {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+}
+
+.MachineModal .MachineModal-header .Machine-data .machine-status.inactive {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ff4444;
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+}
+
+.MachineModal .MachineModal-header .Machine-data .location {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: green;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.MachineModal .sensor-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.MachineModal .sensor-grid .sensor-values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17%, 1fr));
+  gap: 0.5rem;
+}
+
+.MachineModal .sensor-grid .sensor-values .value-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem;
+  background: #2a2d32;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  border: 1px solid #363a3f;
+}
+
+
+.MachineModal .sensor-grid .sensor-values .value-item .key {
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-bottom: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.MachineModal .sensor-grid .sensor-values .value-item .value {
+  font-size: 1rem;
+  color: #ffffff;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.MachineModal .sensor-grid .sensor-values .no-data {
+  text-align: center;
+  color: white;
+}
+
+.location-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 10px;
+  z-index: 1000;
+  width: 50%;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.location-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header .modal-header-title {
+  font-size: 36px;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  background: linear-gradient(45deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+
+.modal-header .close-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* 
+.MachineModal .sensor-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(25%, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+} */
+
+/* .sensor-card {
+  background-color: #2a2d32;
+  border-radius: 6px;
+  padding: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  min-width: 150px;
+} */
+
+/* .visualization-section {
+  flex: 1.5;
+  background: #22252a;
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+} */
+
+
+/* .chart-container {
+  width: 100%;
+  flex: 1;
+  background: #2a2d32;
+  border-radius: 6px;
+  border: 1px solid #363a3f;
+  padding: 0.5rem;
+  min-height: 300px;
+} */
+
+
+
+@media (max-width: 480px) {
+  .dashboard-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    padding: 10px;
+  }
+
+  /* Ensure modal fits properly on small screens */
+  .modal {
+    width: 95%;
+    max-width: 95%;
+    max-height: 85vh;
+    padding: 15px;
+  }
+}
+
+
+.sensor-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.sensor-label {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.sensor-value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.sensor-status-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sensor-status-circle.active {
+  background-color: #4caf50;
+  /* Green */
+}
+
+.sensor-status-circle.inactive {
+  background-color: #f44336;
+  /* Red */
+}
